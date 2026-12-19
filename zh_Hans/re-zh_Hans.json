@@ -93,7 +93,7 @@
                 "Spit": "呕吐",
                 "BodySlam": "身体投掷",
                 "BurningTendril": "Burning Tendril",
-                "FootOrb": "Foot Orb",
+                "FootOrb": "球足",
                 "PhasicBlade": "相位刃",
                 "Proboscis": "长吻",
                 "ProjectileVomit": "喷射性呕吐",
@@ -1259,7 +1259,9 @@
                 "MarineCombat": "海洋战斗",
                 "PeacekeeperHeavy": "和平卫士重甲",
                 "PeacekeeperMedium": "和平卫士中甲",
-                "PeakeeperWeapons": "和平卫士武器"
+                "PeakeeperWeapons": "和平卫士武器",
+                "MartialTechWeapons": "军用科技武器",
+                "Grenades": "手雷"
             },
             "GeneralTraining": {
                 "AllowedDrops": "1级通用专长",
@@ -1363,6 +1365,9 @@
                     },
                     "GreaterAttackRollNote": "目标必须成功通过@Check[fortitude|against:alchemist]豁免，否则承受下述效果之一：笨拙1，目眩，耳聋，力竭1，措手不及，呆滞1或在速度上承受-10尺状态减值。 @UUID[Compendium.pf2e.feat-effects.Item.VTJ8D23sOIfApEt3]",
                     "TrueAttackRollNote": "目标必须成功通过@Check[fortitude|against:alchemist]豁免，否则承受下述效果之一：笨拙1，目眩，耳聋，力竭2，措手不及，呆滞2或在速度上承受-15尺状态减值。 @UUID[Compendium.pf2e.feat-effects.Item.VTJ8D23sOIfApEt3]"
+                },
+                "SmokeBomb": {
+                    "Note": "你的炸弹会在@Template[burst|distance:10]区域内创造出一片烟云。由你选择目标所在空间的一角作为烟云的中心。处在这片区域内的生物都会获得@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}状态。这阵烟雾持续1分钟。"
                 }
             },
             "Aid": {
@@ -1510,7 +1515,8 @@
                     "MagicalResistance": "魔法抗性",
                     "RainOfBolts": "螺栓雨",
                     "ReinforcedChassis": "加固外壳",
-                    "CoreRejuvenation": "核心重启"
+                    "CoreRejuvenation": "核心重启",
+                    "ResilientChassis": "坚韧外壳"
                 },
                 "EnergyBeam": {
                     "CriticalHit": "重击时，目标受到等于武器伤害骰数的持续火焰伤害。你的眼部射线不会添加重击专精效果。"
@@ -1551,7 +1557,8 @@
             "AnimalSkin": {
                 "BracersOfArmor": "野兽之肤w/盔甲护腕",
                 "ExplorersClothing": "野兽之肤w/探险者服装",
-                "MageArmor": "野兽之肤w/法术护甲"
+                "MageArmor": "野兽之肤w/法术护甲",
+                "BandsOfForce": "野兽之肤（力场手环）"
             },
             "DancingShield": {
                 "Prompt": "选择盾牌AC加值。"
@@ -1992,6 +1999,15 @@
                         "Label": "明心头巾 — 护卫思维",
                         "Text": "如果你成功通过此豁免，由<em>明心头巾</em>给予的心灵伤害抗力提升至10，持续1分钟。 @UUID[Compendium.pf2e.equipment-effects.Item.sbxGrVdEsYZ5KiCj]{Effect: Shield Thoughts}"
                     }
+                },
+                "Variety": {
+                    "Greater": "高等",
+                    "Lesser": "次等",
+                    "Major": "上等",
+                    "Moderate": "中等"
+                },
+                "Fetters": {
+                    "Note": "你每次作出操作动作时都必须通过@Check[flat|dc:11|name:Fetters|showDC:all]，否则该动作失败。"
                 }
             },
             "FighterWeaponMasteryLegend": {
@@ -2113,7 +2129,9 @@
                 "SecondAbility": "选择一个第二能力。",
                 "WeaponDamageDice": "选择武器伤害骰数。",
                 "Heritage": "选择一个传承。",
-                "DifficultyClass": "选择DC。"
+                "DifficultyClass": "选择DC。",
+                "Lore": "选择一项学识技能。",
+                "Grenade": "选择手雷类型"
             },
             "SterlingDynamo": {
                 "Label": "纹银机铠士",
@@ -2172,6 +2190,9 @@
                     "MeleeNote": "当你成功对于一名敌人使用单手近战武器进行了一次打击时，你使用单手火器或单手弩对该敌人进行的下一次远程打击就不会触发那些只对远程攻击而不会对近战攻击触发的反应动作，诸如反应打击。你获得的枪剑击鸣的所有好处如果未被使用，会在你的下个回合结束时消失。",
                     "RangedNote": "当你对于一个近战触及范围内的敌人使用一把单手火器或单手弩进行了一次成功的远程打击，当你下一次用单手武器做出近战攻击时该敌人会处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]的状态。你获得的枪剑击鸣的所有好处如果未被使用，会在你的下个回合结束时消失。",
                     "RollOptionLabel": "枪剑击鸣 — 敌人在触及范围内"
+                },
+                "Siegebreaker": {
+                    "DamageNote": "这次打击无视目标的10点硬度（如有），如果目标使用盾牌格挡则无视盾牌的10点硬度。"
                 }
             },
             "Oracle": {
@@ -2694,7 +2715,8 @@
             "MountainStance": {
                 "BracersOfArmor": "山岳架势w/盔甲护腕",
                 "ExplorersClothing": "山岳架势w/探险者服装",
-                "MageArmor": "山岳架势 / 法术护甲"
+                "MageArmor": "山岳架势 / 法术护甲",
+                "BandsOfForce": "山岳架势（力场手环）"
             },
             "PackAttack": {
                 "Label": "目标位于至少两个盟友的射程内"
@@ -2742,7 +2764,12 @@
                     "Dijiang": "原始脉冲",
                     "Gandharva": "天界之歌",
                     "Kanchil": "迷惑之箭",
-                    "Leungli": "汹涌飞溅"
+                    "Leungli": "汹涌飞溅",
+                    "Firefly": "明光火花",
+                    "Kaztili": "刻薄言辞",
+                    "Kirakor": "刺耳音符",
+                    "Murxie": "明光火花",
+                    "Veredram": "荆棘倒刺"
                 },
                 "LuminousSprite": {
                     "Light": "点燃"
@@ -4170,7 +4197,11 @@
                     "Note": "若你在学识技能上的熟练度达到专家，你赚取收入检定失败时可获得的收入翻倍，原本结果为大失败的情况除外。"
                 },
                 "FastRecovery": {
-                    "Note": "你每次对持续中的疾病或毒素强韧豁免成功时，使其阶段降低2，对于恶性疾病或毒素则降低1。你每次对持续中的疾病或毒素强韧豁免大成功时，使其阶段降低3，对于恶性疾病或毒素则降低2。"
+                    "Note": "你每次对持续中的疾病或毒素强韧豁免成功时，使其阶段降低2，对于恶性疾病或毒素则降低1。你每次对持续中的疾病或毒素强韧豁免大成功时，使其阶段降低3，对于恶性疾病或毒素则降低2。",
+                    "CriticalSuccessNote": "你使疾病或毒素的阶段降低3。",
+                    "SuccessNote": "你使疾病或毒素的阶段降低2。",
+                    "VirulentCriticalSuccessNote": "你使恶性疾病或毒素的阶段降低2。",
+                    "VirulentSuccessNote": "你使恶性疾病或毒素的阶段降低1。"
                 },
                 "ClawdancerDedication": {
                     "FrenziedClaw": "狂怒之爪",
@@ -4444,6 +4475,9 @@
             "Staff": {
                 "AccursedStaff": {
                     "Note": "当一名敌人在对抗你所施放的具有诅咒特征的法术时豁免失败，你获得等同于该法术环级两倍的临时生命值。此临时生命值持续10分钟。此处所指的“敌人”必须是显著的威胁，并且自愿承受诅咒者亦不被包括在内。"
+                },
+                "StaffOfTheDreamlands": {
+                    "InDreamlands": "在幻梦境中"
                 }
             },
             "SpellEffectAnimalFeature": {
@@ -4602,7 +4636,10 @@
                 "VampiricSpell": "你获得等同于该法术对一个生物造成的初始伤害的一半的临时生命值；选用受到伤害最高的生物来计算此临时生命值。这些临时生命持续1分钟。",
                 "OverburdeningSpell": "若你使用的下个动作是施放以单个生物为目标的法术，除非该目标不受法术影响，否则其速度承受-15尺状态减值，持续1轮（此减值对攀爬、飞行和游泳速度翻倍）。@UUID[Compendium.pf2e.feat-effects.Item.RT4mBRa3UlnALH3O]",
                 "ReachOfTheDead": "你可以从60尺内一名奴仆所在的位置施放该法术。该奴仆将变为法术的源点；以它而非你所在的空间为起点判断射程与掩蔽。随后，该奴仆被摧毁。",
-                "SkeletalExtension": "若你的下个动作是施展会摧毁奴仆的坟墓法术，直到本回合结束，你的触及增加10尺，且进行快步时可以移动15尺。@UUID[Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A]"
+                "SkeletalExtension": "若你的下个动作是施展会摧毁奴仆的坟墓法术，直到本回合结束，你的触及增加10尺，且进行快步时可以移动15尺。@UUID[Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A]",
+                "PallidHealing": {
+                    "Text": "你对自己造成@Damage[1d10]虚空伤害。此伤害忽视所有抗力与免疫，即使你会被虚能效果治疗，也仍然会受到此伤害。若你的下一个动作是使用此镰刀进行打击或施放具有疾病或虚能特征的法术，则该次打击或法术额外造成等同于你所受伤害数值的虚能伤害。"
+                }
             },
             "AwakenedAnimal": {
                 "LateAwakener": {
@@ -4710,7 +4747,8 @@
                 "ScalyHide": {
                     "BracersOfArmor": "复鳞皮肤 w/ 力场手环",
                     "ExplorersClothing": "复鳞皮肤 w/ 探险者服装",
-                    "MageArmor": "复鳞皮肤 w/ 法术护甲"
+                    "MageArmor": "复鳞皮肤 w/ 法术护甲",
+                    "BandsOfForce": "覆鳞皮肤（力场手环）"
                 },
                 "HeartOfEarth": {
                     "RollOptionLabel": "大地之心—使用精确震颤感知"
@@ -5515,7 +5553,11 @@
                 "Arms": "手臂",
                 "Head": "头部",
                 "Legs": "腿",
-                "Torso": "躯干"
+                "Torso": "躯干",
+                "Bones": "骨骼",
+                "Joints": "关节",
+                "Muscles": "肌肉",
+                "Wrists": "手腕"
             },
             "SwearOath": {
                 "RollOptionLabel": "宣誓信条 — 为已准备的动作启用加值"
@@ -6109,6 +6151,9 @@
                         "Title": "法师杀手",
                         "Text": "被你使用法师杀手之爪打击的生物必须尝试一次@Check[will|against:class-spell|options:inflicts:stupefied]豁免，对抗你职业DC或法术DC中的较高值。失败时，该生物陷入@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{呆滞 Stupefied 1}，持续1分钟（大失败时则为@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{呆滞 Stupefied 2}）。"
                     }
+                },
+                "FormianBiotoxin": {
+                    "Text": "当你用颚打击造成重击时，目标必须成功通过一次@Check[fortitude|against:class-spell|options:inflicts:enfeebled]对抗你职业DC或法术DC中的较高值，否则陷入@UUID[Compendium.sf2e.conditions.Item.MIRkyAjyBeXivMa7]{力竭 1}，持续1轮（或大失败时持续1分钟）。"
                 }
             },
             "GapTouched": {
@@ -6374,6 +6419,98 @@
             },
             "BloodRedBludgeon": {
                 "TearTeethLabel": "撕裂之齿"
+            },
+            "Madrosarai": {
+                "ScorchingLifeblood": {
+                    "Note": "任何与你相邻的生物，只要触碰你、对你造成穿刺或挥砍伤害，或以近战无武装攻击命中你，就会受到@Damage[3d6[fire]]伤害。"
+                }
+            },
+            "Maraquoi": {
+                "DiveBomb": {
+                    "Note": "目标对这次攻击@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}。"
+                }
+            },
+            "Moyishuu": {
+                "Soulfeel": {
+                    "Fury": "愤怒",
+                    "Joy": "喜悦",
+                    "Sorrow": "悲伤",
+                    "Wonder": "惊奇"
+                },
+                "SonicSync": {
+                    "Note": "你可以用自由动作将魂感改变为另一种情绪。"
+                }
+            },
+            "Orocoran": {
+                "PlentifulBile": {
+                    "CoatInBile": "涂抹胆汁",
+                    "Slitherskin": "滑肤",
+                    "SpewAcidicBile": "喷吐酸蚀胆汁"
+                }
+            },
+            "Raxilite": {
+                "FloralShifter": {
+                    "Flowering": "开花",
+                    "Seeding": "结籽"
+                },
+                "Inheritor": {
+                    "Prompt": "选择一项领域。",
+                    "Bioengineer": "生物工程师",
+                    "Daredevil": "冒险家",
+                    "Emissary": "使节",
+                    "Interstellar Pilot": "星际驾驶员",
+                    "Physician": "医师",
+                    "Software Architect": "软件架构师"
+                }
+            },
+            "Ryphorian": {
+                "BondedTandemFeint": {
+                    "Note": "直到你的下回合结束，目标对你或羁绊伙伴进行的近战与远程攻击也陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}。"
+                }
+            },
+            "Skittermander": {
+                "Cannonball": {
+                    "AttackLabel": "人肉炮弹"
+                },
+                "ClingingBite": {
+                    "GrabAlteration": "你只能在颚咬成功重击后（而不是命中时），或者当你使一个生物@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}时才能使用擒获。"
+                },
+                "Fluffy": {
+                    "SummerCoat": "夏毛",
+                    "WinterCoat": "冬毛"
+                }
+            },
+            "Asleep": {
+                "Label": "睡眠中"
+            },
+            "Faun": {
+                "AdaptablePerformer": {
+                    "Note": "你获得临时生命值，数值等同于你的等级的一半，持续1轮。 @UUID[Compendium.pf2e.feat-effects.Item.k3AdapPerfHp9mQx]{效果：多面表演者}"
+                }
+            },
+            "SpellEffectMirrorImage": {
+                "DegreeOfSuccess": {
+                    "CriticalSuccess": "如果一次攻击骰大成功，并且将命中一个幻象，一个幻象被摧毁，并且攻击骰变为对目标的一次成功攻击。",
+                    "Failure": "如果一个攻击骰没有命中目标的AC，但是也没有大失败，它会摧毁一个幻象，但是没有额外的效果（即使该攻击在失败时通常会有效果）。",
+                    "Success": "当一个幻象被命中时，它会被摧毁。"
+                },
+                "Images": {
+                    "One": "仅有一个幻象时，命中目标的概率为二分之一（[[/r 1d6 #Mirror Image]] 骰出1–3）。",
+                    "Three": "如果三个幻象均存在，有四分之一的几率命中目标（[[/r 1d4 #Mirror Image]] 骰出1）。",
+                    "Two": "如果两个幻象存在，有三分之一的概率命中目标（[[/r 1d6 #Mirror Image]] 骰出1–2）。"
+                },
+                "Title": "镜影术"
+            },
+            "SpellEffectPrayermoji": {
+                "Label": "祈祷表情",
+                "PrayerofGrace": "优雅祈祷",
+                "PrayerofHealing": "治疗祈祷",
+                "PrayerofProtection": "庇护祈祷",
+                "PrayerofRetribution": "报应祈祷",
+                "PrayerofRetributionNote": "用近战打击命中你的生物受到@Damage[(@item.level - 1)[spirit]]伤害。"
+            },
+            "SpellEffectNaturesEnmity": {
+                "PrimalSpellAddendum": "你施放原能法术时需要通过@Check[flat|dc:5|name:Nature's Enmity|showDC:all]，否则法术失败。"
             }
         },
         "RuleElement": {
@@ -6597,7 +6734,10 @@
             "RockyOrBarren": "在岩石或贫瘠地形中",
             "Wilderness": "在野外",
             "SevereCold": "在严寒区域中",
-            "ImpersonateFriendform": "To Impersonate Friendform participant"
+            "ImpersonateFriendform": "To Impersonate Friendform participant",
+            "Natural": "在自然地形中",
+            "Land": "在陆地上",
+            "DifficultTerrainOrUnevenSurface": "困难地形或不平地面"
         },
         "OracleCurses": {
             "Label": {
@@ -7184,7 +7324,9 @@
                             "Wasp": "黄蜂",
                             "WormCave": "洞穴蠕虫",
                             "BatSmall": "小型蝙蝠",
-                            "InsectSmall": "小型昆虫"
+                            "InsectSmall": "小型昆虫",
+                            "Snake": "蛇",
+                            "Squirrel": "松鼠"
                         },
                         "Tiny": "超小型动物"
                     },
@@ -8675,7 +8817,8 @@
                     "Name": "神话机动"
                 },
                 "MythicPower": {
-                    "Name": "神话之力"
+                    "Name": "神话之力",
+                    "Addendum": "该生物拥有3点神话点，并可以将这些神话点用于此动作。"
                 },
                 "MythicResilience": {
                     "Name": "神话韧性"
@@ -9789,7 +9932,9 @@
                 "Starvation": "饥饿",
                 "Thirst": "口渴",
                 "NonMagicalPhysical": "非魔法物理伤害",
-                "UnholyCreaturesEffects": "邪秽生物或效果造成的伤害"
+                "UnholyCreaturesEffects": "邪秽生物或效果造成的伤害",
+                "PositiveEmotions": "正面情绪",
+                "AuditorySpellsActions": "具有听觉特征的法术和动作"
             }
         },
         "Color": {
@@ -10008,7 +10153,71 @@
             "Roseguard": "玫瑰团学识",
             "Sandpoint": "沙尖镇学识",
             "Shory": "硕理学识",
-            "Westcrown": "西冠城学识"
+            "Westcrown": "西冠城学识",
+            "AbsalomStation": "艾巴萨罗姆空间站学识",
+            "Akiton": "阿基顿学识",
+            "Alchemical": "炼金学识",
+            "Algollthu": "阿尔古苏学识",
+            "Alkenstar": "阿肯斯塔学识",
+            "AncientOsirion": "古奥斯里昂学识",
+            "Aucturn": "奥克腾学识",
+            "Augmentation": "殖装学识",
+            "Azlant": "阿兹兰特学识",
+            "Belkzen": "贝尔克赞学识",
+            "Cartography": "制图学识",
+            "Cheliax": "切利亚斯学识",
+            "Clockwork": "发条学识",
+            "Corporate": "企业学识",
+            "CrimsonReclaimers": "绯红复国团学识",
+            "Dahak": "达哈克学识",
+            "Devourer": "吞噬者学识",
+            "Diaspora": "流散带学识",
+            "Drift": "漂流域学识",
+            "Fashion": "时尚学识",
+            "Fungus": "真菌学识",
+            "GhostLevels": "幽灵层学识",
+            "Government": "政府学识",
+            "Highhelm": "高盔堡学识",
+            "History": "历史学识",
+            "Infosphere": "信息圈学识",
+            "Isger": "依斯嘉学识",
+            "Junker": "废品学识",
+            "Kintargo": "金塔格学识",
+            "Liavara": "利亚瓦拉学识",
+            "LifeScience": "生命科学学识",
+            "Magitech": "魔法科技学识",
+            "ManaWastes": "法力废土学识",
+            "Market": "市场学识",
+            "Media": "媒体学识",
+            "Necromancy": "死灵学识",
+            "PhysicalScience": "物理科学学识",
+            "Piracy": "海盗学识",
+            "Plains": "平原学识",
+            "PlaneOfAir": "气元素位面学识",
+            "PlaneOfFire": "火元素位面学识",
+            "PlaneOfMetal": "金元素位面学识",
+            "PlaneOfWood": "木元素位面学识",
+            "Quah": "郭学识",
+            "Razmir": "拉兹密尔学识",
+            "Revolution": "革命学识",
+            "Salvage": "打捞学识",
+            "Shelyn": "莎琳学识",
+            "ShiningSentinels": "闪耀哨兵学识",
+            "Sports": "运动学识",
+            "StarfinderSociety": "寻星者协会学识",
+            "Surgery": "手术学识",
+            "Technology": "科技学识",
+            "Thassilon": "瑟西隆学识",
+            "Travel": "旅行学识",
+            "Treerazer": "毁木者学识",
+            "Urgathoa": "厄加图娅学识",
+            "Vampire": "吸血鬼学识",
+            "Vehicle": "载具学识",
+            "Vesk8": "维斯克八号学识",
+            "Vidgame": "电子游戏学识",
+            "Weather": "天气学识",
+            "Zevgavizeb": "泽乌伽瓦灾布学识",
+            "SalvationsEnd": "救赎终局学识"
         },
         "GenericLabel": {
             "PreviousAction": {
@@ -10468,6 +10677,23 @@
                         "Silencer": {
                             "LabelTactical": "战术型消音器",
                             "CriticalNoteTactical": "当打击造成重击时，目标将陷入失声状态：无法发动声波攻击，亦不能使用具备听觉特征的动作。由于施法所需的咒语吟诵与声响被阻断，目标同样无法施展法术，晦匿法术除外。目标可以通过一次成功的@Check[will|dc:27]豁免抵抗消音器的效果。"
+                        },
+                        "AcidModule": {
+                            "LabelCommercial": "商用型酸蚀模块",
+                            "LabelTactical": "战术型酸蚀模块",
+                            "CriticalNoteCommercial": "重击时，目标还须成功通过@Check[fortitude|dc:24]，否则其AC承受–1状态减值，直至你下个回合结束。",
+                            "CriticalNoteTactical": "重击时，目标还须成功通过@Check[fortitude|dc:34]，否则其AC承受–1状态减值，直至你下个回合结束。"
+                        },
+                        "BoomRipple": {
+                            "LabelCommercial": "商用型爆震波纹",
+                            "LabelTactical": "战术型爆震波纹",
+                            "CriticalNoteCommercial": "当你以此武器造成重击时，你在打击目标所处空间上由你选定的一个角，制造出一道@Template[type:burst|distance:10]的冲击波；若你是借助主目标职业特性造成重击，则冲击波改用你区域射击的范围。区域内的生物受到@Damage[2d6[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:20|basic|options:area-effect,forced-movement]），豁免大失败的生物会被推离区域中心10尺。这属于强迫移动。",
+                            "CriticalNoteTactical": "当你以此武器造成重击时，你在打击目标所处空间上由你选定的一个角，制造出一道@Template[type:burst|distance:20]的冲击波；若你是借助主目标职业特性造成重击，则冲击波改用你区域射击的范围。区域内的生物受到@Damage[4d6[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:30|basic|options:area-effect,forced-movement]），豁免大失败的生物会被推离区域中心10尺。这属于强迫移动。"
+                        },
+                        "RadiationModule": {
+                            "LabelCommercial": "商用型辐射模块",
+                            "LabelTactical": "战术型辐射模块",
+                            "CriticalNoteCommercial": "重击时，目标必须尝试一次@Check[fortitude|dc:22]对抗重度辐射病。"
                         }
                     }
                 },
@@ -10481,6 +10707,17 @@
                 },
                 "UltralightWings": {
                     "WingsDeployed": "轻量化翅膀 — 翅膀已展开"
+                },
+                "Necrograft": {
+                    "BoneBlade": "骨刃"
+                },
+                "Grenade": {
+                    "Electromag": "电磁手雷",
+                    "Flash": "闪光手雷",
+                    "Frag": "破片手雷",
+                    "Glitterbomb": "光尘炸弹",
+                    "Incendiary": "爆燃手雷",
+                    "Smoke": "烟雾手雷"
                 }
             },
             "Sarcesian": {
@@ -10720,6 +10957,9 @@
                 },
                 "SuppressingFire": {
                     "Note": "若你进行一次具有区域特征的攻击，受影响区域内的敌人如果没有成功通过对你攻击的豁免，便会陷入@UUID[Compendium.sf2e.conditions.Item.enA7BxAjBb7ns1iF]，直到你的下个回合开始。"
+                },
+                "WhirlingSwipe": {
+                    "DCUpgradeLabel": "具有回摆特征或横扫特征的武器"
                 }
             },
             "Prompt": {
@@ -10884,6 +11124,12 @@
                 "DoubleDraw": {
                     "shobhad": {
                         "Description": "你可以高效地在四只手臂间移动所持握的装备。你交互两次，每次取出，存放或交换你持有的物品。"
+                    },
+                    "kasatha": {
+                        "Description": "使用你的多对手，你可以快速调整你的装备。你交互至多两次，每次取出、存放或交换你持有的物品。"
+                    },
+                    "skittermander": {
+                        "Description": "使用你的多对手，你可以快速调整你的装备。你交互至多两次，每次取出、存放或交换你持有的物品。"
                     }
                 }
             },
@@ -10923,6 +11169,29 @@
                 },
                 "SudoSpell": {
                     "Alteration": "法术的能量会反射回响。在你的下个回合结束前，你可以第二次施放这一法术而无需消耗法术位。"
+                }
+            },
+            "Bantrid": {
+                "HollowOrb": {
+                    "RollOptionLabel": "空心球 — 在液体表面移动"
+                },
+                "MagneticOrb": {
+                    "RollOptionLabel": "磁性球 — 在金属表面上"
+                }
+            },
+            "Mechanic": {
+                "Exocortex": {
+                    "Prompt": "选择你的外皮层。"
+                }
+            },
+            "Technomancer": {
+                "ProgrammingLanguages": {
+                    "Prompt": "选择一种编程语言。"
+                }
+            },
+            "Nanocyte": {
+                "AlterationArray": {
+                    "StrikeLabel": "纳米体"
                 }
             }
         },
