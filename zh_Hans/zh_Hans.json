@@ -921,7 +921,27 @@
                     "tempweave": "保温织服",
                     "thinplate": "薄板甲",
                     "veskarium-imperial-plate": "维斯卡里姆帝国板甲",
-                    "estex-suit": "埃斯特克斯服装"
+                    "estex-suit": "埃斯特克斯服装",
+                    "aeon-guard-battle-dress": "万古卫队战装",
+                    "aquavarius-armor": "适水护甲",
+                    "archon-armor": "圣使护甲",
+                    "bonecowl-armor": "骨罩护甲",
+                    "carapace-armor": "甲壳护甲",
+                    "carvesong": "雕刻之歌",
+                    "clandestine-suit": "隐秘套装",
+                    "drifters-jacket": "漂流者夹克",
+                    "evolutionary-armor": "演化护甲",
+                    "lucidity-shawl": "清明披肩",
+                    "mageplate": "法师板甲",
+                    "med-shell": "医疗壳甲",
+                    "myrmidon-siegebreaker-plate": "密耳弥多涅破城板甲",
+                    "nanosuit": "纳米服",
+                    "rescue-suit": "救援套装",
+                    "retrieval-harness": "回收背带",
+                    "rocketeer-armor": "火箭手护甲",
+                    "sensory-amplification-suit": "感官增幅套装",
+                    "stormbreaker-armor": "破岚护甲",
+                    "veskarium-brigandine": "维斯卡里姆镶片甲"
                 },
                 "Category": {
                     "light-barding": "轻型坐骑护甲",
@@ -7127,7 +7147,7 @@
             "anchoring": {
                 "Name": "锚定",
                 "Note": {
-                    "criticalSuccess": "如果你用锚定武器对目标重击，武器会在目标上施放@UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]（@Check[will|dc:27|name:Anchoring Rune]，反制调整值[[/r 1d20+17 # Anchoring Rune Counteract Check]]{+17}）。"
+                    "criticalSuccess": "如果你以锚定武器重击目标，该武器会对目标施放@UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]法术（@Check[will|dc:27|name:Anchoring Rune]，反制调整值[[/r 1d20+17 #Counteract]]{+17}）。"
                 }
             },
             "axiomatic": {
@@ -7215,8 +7235,8 @@
             "greaterAnchoring": {
                 "Name": "高等锚定",
                 "Note": {
-                    "criticalSuccess": "当你用锚定武器重击一个目标时，武器对目标施放8环@UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]（@Check[will|dc:38|name:Greater Anchoring Rune]，反制调整值[[/r 1d20+28 #Greater Anchoring Rune Counteract Check]]{+28}），如果目标的意志豁免检定大成功， <em>次元拴绳</em>至少会持续一轮，而不是没有效果。",
-                    "success": "当你用该武器命中一个目标但没有重击时，目标受到四环@UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]效果影响一轮且没有豁免（反制调整值[[/r 1d20+28 #Greater Anchoring Rune Counteract Check]]{+28}）。"
+                    "criticalSuccess": "当你以锚定武器重击一个目标时，该武器对目标施放8环@UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]（@Check[will|dc:38|name:Greater Anchoring Rune]，反制调整值[[/r 1d20+28 #Counteract]]{+28}），不同的是，如果目标的意志豁免大成功，<em>次元锚</em>效果至少会持续一轮，而不是没有效果。",
+                    "success": "当你以锚定武器击中目标但未造成重击时，目标将受到4环@UUID[Compendium.pf2e.spells-srd.Item.ksLCg62cLOojw3gN]影响，持续1轮，且无豁免（反制调整值[[/r 1d20+28 #Counteract]]{+28}）。"
                 }
             },
             "greaterBloodbane": {
@@ -7324,7 +7344,7 @@
             "holy": {
                 "Name": "圣洁",
                 "Note": {
-                    "criticalSuccess": "神圣疗愈 Holy Healing <span class=\"action-glyph\">R</span>（专注，治疗，命能）</p><p><strong>频率</strong> 每日一次</p><p><strong>触发</strong> 你使用这把武器对邪秽生物的打击造成重击</p><hr /><p><strong>效果</strong> 你获得该邪秽生物等级双倍的HP。这是一个善良、命能、治疗效果。"
+                    "criticalSuccess": "神圣疗愈 Holy Healing <span class=\"action-glyph\">R</span>（专注，治疗，命能）<p><strong>频率</strong> 每日一次</p><p><strong>触发</strong> 你使用这把武器对邪秽生物的打击造成重击</p><hr /><p><strong>效果</strong> 你回复两倍于目标邪秽生物等级的HP。"
                 }
             },
             "hopeful": {
@@ -7384,13 +7404,13 @@
             "unholy": {
                 "Name": "邪秽",
                 "Note": {
-                    "criticalSuccess": "堕邪喋血 Unholy Bloodshed <span class='pf2-icon'>R</span>（专注）</p><p><strong>频率</strong> 每日一次</p><p><strong>触发</strong> 你用该武器对一圣洁生物的攻击骰重击</p><hr /><p><strong>效果</strong> 目标受到蚀刻武器每颗武器骰1d8的持续流血伤害。"
+                    "criticalSuccess": "堕邪喋血 Unholy Bloodshed <span class='pf2-icon'>R</span>（专注）<p><strong>频率</strong> 每日一次</p><p><strong>触发</strong> 你用该武器对一圣洁生物的攻击骰重击</p><hr /><p><strong>效果</strong> 目标受到蚀刻武器每颗武器骰1d8的持续流血伤害。"
                 }
             },
             "vorpal": {
                 "Name": "斩首",
                 "Note": {
-                    "criticalSuccess": "不平则鸣 Snicker-Snack <span class=\"action-glyph\">R</span>（专注，死亡，失能）</p><p><strong>触发</strong> 你使用这把武器对有头生物的打击掷出了自然20，造成了重击，且为挥砍伤害</p><hr /><p><strong>效果</strong> 目标必须成功通过一次@Check[fortitude|dc:37|traits:death,incapacitation|name:斩首]豁免，否则将被斩首。这会立即杀死任何生物，除非其不需要头也能存活。对于拥有多头的生物，你通常需要砍下它的最后一颗头颅才能将其杀死。"
+                    "criticalSuccess": "不平则鸣 Snicker-Snack <span class=\"action-glyph\">R</span>（专注，死亡，失能）<p><strong>触发</strong> 你用该武器的打击动作骰出自然20、重击成功且造成了挥砍伤害，目标必须有头</p><hr /><p><strong>效果</strong> 目标必须成功通过一次@Check[fortitude|dc:37|traits:death,incapacitation|name:Vorpal Rune]豁免，否则将被斩首。这会立即杀死任何生物，除非其不需要头也能存活。对于拥有多头的生物，你通常需要砍下它的最后一颗头颅才能将其杀死。"
                 }
             },
             "wounding": {
@@ -8127,7 +8147,8 @@
             "PropertyDescriptionCollisionDC": "载具的DC用于豁免骰以减轻伤害。",
             "PropertyDescriptionCollisionDamage": "载具的碰撞伤害。除非另有说明，否则碰撞会造成钝击伤害。",
             "CurrentHPTitle": "当前生命值",
-            "LevelN": "载具 {level}"
+            "LevelN": "载具 {level}",
+            "SpaceLabel": "占据空间"
         },
         "Familiar": {
             "Master": "主人",
@@ -9386,7 +9407,7 @@
         "TraitDescriptionExposed": "该护甲不具备环境防护装置。所有来自开拓者规则的护甲都具有暴露特征。",
         "TraitDescriptionGirtablilu": "蝎人拥有类人的上半身，以及巨型蝎子的下半身。",
         "TraitDescriptionGrenade": "具有此特征的武器能够以单动作投掷使用区域射击动作，如同其具有区域（爆发）特征。",
-        "TraitDescriptionInstalled": "有些盾牌并非用来持握，而是作为护甲或武器的强化模块被安装。你可以如常将作为护甲强化模块的内嵌盾牌举起。此类盾牌只能被安装在具有格挡特征的武器上。当你使用带有该武器强化模块的格挡武器以获得AC加值时，该强化模块会释放出惯性抑制屏障，使你自动举起盾牌。如果你将该武器用于其他用途，盾牌不再保持举起，且你不再获得AC加值。你不能以其他方式举起一面作为强化模块的内嵌盾牌。",
+        "TraitDescriptionInstalled": "<p>有些盾牌并非用来持握，而是作为护甲或武器的强化模块被安装。你可以如常将作为护甲强化模块的内嵌盾牌举起。此类盾牌只能被安装在具有招架特征的武器上。当你使用带有该武器强化模块的招架武器以获得AC加值时，该强化模块会释放出惯性抑制屏障，使你自动举起盾牌。如果你将该武器用于其他用途，盾牌不再保持举起，且你不再获得AC加值。你不能以其他方式举起一面作为强化模块的内嵌盾牌。</p>\n<p>内嵌武器必须与另一件装备结合才能使用。该特征会注明武器需要安装进哪类物品。你必须持握或穿着该武器所安装进的物品，才能用它进行攻击。通常一件物品只能安装一件内嵌武器，且内嵌武器不能再加装武器强化模块。内嵌武器的功能与武器强化模块相同，区别在于它可以像武器一样使用强化表提升品级。但其品级不能超过所安装物品的品级。此类武器始终具有内嵌特征。</p>",
         "TraitDescriptionMaftet": "翼狮人拥有类人的上半身、狮形的下半身，以及鹰状的双翼。",
         "TraitDescriptionNightmare": "梦魇危害为冷原所独有。梦魇危害在许多方面都类似于作祟危害，潜在的受害者可能要等到发现驱魔无法解除这种危害时，才会察觉这个可怕的真相。",
         "TraitDescriptionPowered": "此类近战武器使用电池供能。你可以通过交互动作，或是在武器拔出或收起时启动或停机动力武器。此类武器装有商用型电池，且每日消耗1点充能（而非每次攻击消耗1点充能）。如果你尝试使用电量耗尽或已停机的动力武器进行攻击，它将视为临时武器。模块化（动力）武器会在切换其模块配置时自行启动或停机。",
