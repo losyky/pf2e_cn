@@ -427,7 +427,7 @@
                     "criticalSuccess": "<strong>效果</strong> 这颗炸弹同时造成@Damage[(1[splash])[void]]伤害，并目标陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 Sickened 1}。"
                 },
                 "Major": {
-                    "criticalSuccess": "<strong>效果</strong> 这颗炸弹同时造成@Damage[(4[splash])[void]]伤害，并目标陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 Sickened 4}。",
+                    "criticalSuccess": "<strong>效果</strong> 这颗炸弹还会造成@Damage[(4[splash])[void]]{4 void splash damage}，并使目标陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 Sickened 4}。",
                     "success": "<strong>效果</strong> 这颗炸弹同时造成@Damage[(4[splash])[void]]伤害。"
                 },
                 "Moderate": {
@@ -586,7 +586,7 @@
                 },
                 "Lesser": {
                     "success": "<strong>效果</strong> 这颗炸弹同时造成@Damage[1[bleed]]和@Damage[(1[splash])[piercing]]伤害。",
-                    "criticalSuccess": "<strong>效果</strong> 这颗炸弹同时造成@Damage[(2*1)[bleed]]和@Damage[(1[splash])[piercing]]伤害。"
+                    "criticalSuccess": "<strong>效果</strong> 这颗炸弹还会造成@Damage[(2*1)[bleed]]和@Damage[(1[splash])[piercing]]{1 piercing splash damage}。"
                 },
                 "Major": {
                     "success": "<strong>效果</strong> 这颗炸弹同时造成@Damage[5[bleed]]和@Damage[(4[splash])[piercing]]伤害。",
@@ -1601,7 +1601,8 @@
                 "ScalesOfTheDragon": {
                     "MageArmor": "龙之鳞w/法术护甲",
                     "BracersOfArmor": "龙之鳞w/盔甲护腕",
-                    "ExplorersClothing": "龙之鳞w/探险者服装"
+                    "ExplorersClothing": "龙之鳞w/探险者服装",
+                    "BandsOfForce": "龙之鳞（力场手环）"
                 },
                 "Prompt": "选择一种龙。"
             },
@@ -2008,6 +2009,9 @@
                 },
                 "Fetters": {
                     "Note": "你每次作出操作动作时都必须通过@Check[flat|dc:11|name:Fetters|showDC:all]，否则该动作失败。"
+                },
+                "FiendishTeleportation": {
+                    "RollOptionLabel": "魔族传送 — 行走时对抗此次移动触发的反应"
                 }
             },
             "FighterWeaponMasteryLegend": {
@@ -3333,7 +3337,8 @@
                     "Stumbling": "踉跄",
                     "TwirlingThrow": "回旋投掷",
                     "TwirlingThrowNote": "该武器会在攻击后飞回你的手上",
-                    "DualSecondAttackLabel": "双发终结 — 第二次攻击"
+                    "DualSecondAttackLabel": "双发终结 — 第二次攻击",
+                    "LethalDamage": "终结技 — 绝杀终结伤害"
                 },
                 "GoadingFeint": {
                     "Note": "虚招成功时，取代虚招的通常效果，直到目标的下个回合结束，其对你的下一次攻击骰受到-2环境减值。@UUID[Compendium.pf2e.feat-effects.Item.rflbFzV44Fd6aBLE]"
@@ -4638,7 +4643,9 @@
                 "ReachOfTheDead": "你可以从60尺内一名奴仆所在的位置施放该法术。该奴仆将变为法术的源点；以它而非你所在的空间为起点判断射程与掩蔽。随后，该奴仆被摧毁。",
                 "SkeletalExtension": "若你的下个动作是施展会摧毁奴仆的坟墓法术，直到本回合结束，你的触及增加10尺，且进行快步时可以移动15尺。@UUID[Compendium.pf2e.feat-effects.Item.CM7kDXU9Mf06oT4A]",
                 "PallidHealing": {
-                    "Text": "你对自己造成@Damage[1d10]虚空伤害。此伤害忽视所有抗力与免疫，即使你会被虚能效果治疗，也仍然会受到此伤害。若你的下一个动作是使用此镰刀进行打击或施放具有疾病或虚能特征的法术，则该次打击或法术额外造成等同于你所受伤害数值的虚能伤害。"
+                    "Text": "你对自己造成@Damage[1d10]虚空伤害。此伤害忽视所有抗力与免疫，即使你会被虚能效果治疗，也仍然会受到此伤害。若你的下一个动作是使用此镰刀进行打击或施放具有疾病或虚能特征的法术，则该次打击或法术额外造成等同于你所受伤害数值的虚能伤害。",
+                    "Option": "群蛾爱抚 — 苍白收割",
+                    "Title": "苍白收割"
                 }
             },
             "AwakenedAnimal": {
@@ -5450,7 +5457,7 @@
                         "Label": "末世天劫之雨"
                     },
                     "Label": "万刃天箭",
-                    "Note": "每当你以你的神迹武器成功打击一个敌人，至多两个相邻目标的敌人被复制出的投射物击中，受到@Damage[@item.system.damage.dice@item.system.damage.die[spirit]|options:exemplar-spirit-damage]伤害。"
+                    "Note": "每当你以你的武具神迹成功打击一个敌人，至多两个与目标相邻的敌人被复制出的投射物击中，受到@Damage[@item.system.damage.dice@item.system.damage.die[spirit]|options:damage:tag:exemplar]伤害。"
                 },
                 "MatedBirdsInPairedFlight": {
                     "Pair": "两种不同神迹。",
@@ -6193,7 +6200,10 @@
             },
             "Izalgun": {
                 "IntimidatingAthlete": {
-                    "Note": "You can attempt an [[/act demoralize skill=athletics]]{Athletics} or Intimidation check to [[/act demoralize]] one creature within 30 feet."
+                    "Note": "你可以用运动（[[/act demoralize skill=athletics]]）或威吓（[[/act demoralize skill=intimidation]]）检定对30英尺内的一个生物尝试@UUID[Compendium.sf2e.actions.Item.2u915NdUyQan6uKF]。"
+                },
+                "SolidStance": {
+                    "ToggleLabel": "稳固站姿 — 本回合未移动（起立除外）"
                 }
             },
             "Lashunta": {
@@ -6212,21 +6222,21 @@
                     "CriticalSuccess": "你获得关于该法术或魔法效果的信息，如同你以对应其魔法根源的适当技能进行一次辨识魔法并获得大成功一般。",
                     "RollOptionLabel": "魔法解析",
                     "Success": "你获得关于该法术或魔法效果的信息，如同你以对应其魔法根源的适当技能进行一次辨识魔法并获得成功一般。",
-                    "Text": "一旦锁定了某个法术或魔法效果，你便能够研究其独特的魔法印记来即刻理解它的具体作用。 ",
+                    "Text": "一旦锁定了某个法术或魔法效果，你便能够研究其独特的魔法印记来即刻理解它的具体作用。",
                     "Title": "易咒—魔法解析"
                 },
                 "DismantleSpell": {
                     "CriticalSuccess": "若该法术的阶级不高于你等级的一半（向上取整）加上1，则该法术被反制。",
                     "RollOptionLabel": "法术拆解",
                     "Success": "该法术的效果被压制，直到你的下一回合开始。若该法术的持续时间以轮计数，则其持续时间延长1轮。若该法术没有持续时间，则在你的下一回合开始时，它会再次以相同的生物或区域为目标，如同刚刚被施放一样。",
-                    "Text": "你尝试反制一个法术，或至少暂时压制其效果。 ",
+                    "Text": "你尝试反制一个法术，或至少暂时压制其效果。",
                     "Title": "易咒—法术拆解"
                 },
                 "ElementalSubstitution": {
                     "CriticalSuccess": "若目标法术造成酸蚀、寒冷、电击、火焰或音波伤害，你可以将其伤害类型改为你选择的酸蚀、寒冷、电击、火焰或音波伤害之一。若法术具有持续时间，则其在接下来1分钟内都造成新类型的伤害，随后恢复正常。",
                     "RollOptionLabel": "元素替换",
                     "Success": "如同大成功，但若该法术具有持续时间，则其仅在你的下一回合开始前造成新类型的伤害，随后恢复正常。",
-                    "Text": "原始的元素能量是许多最具代表性的毁灭法术赖以驱动的燃料，而你已经发现了一种方法，能够重新校准这些能量流入物质世界时所经过的魔法通路。 ",
+                    "Text": "原始的元素能量是许多最具代表性的毁灭法术赖以驱动的燃料，而你已经发现了一种方法，能够重新校准这些能量流入物质世界时所经过的魔法通路。",
                     "Title": "易咒—元素替换"
                 },
                 "RedirectMagic": {
@@ -6470,7 +6480,8 @@
             },
             "Skittermander": {
                 "Cannonball": {
-                    "AttackLabel": "人肉炮弹"
+                    "AttackLabel": "人肉炮弹",
+                    "ChoiceLabel": "选择来源生物所用实光缠手带的品级。"
                 },
                 "ClingingBite": {
                     "GrabAlteration": "你只能在颚咬成功重击后（而不是命中时），或者当你使一个生物@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}时才能使用擒获。"
@@ -6511,6 +6522,27 @@
             },
             "SpellEffectNaturesEnmity": {
                 "PrimalSpellAddendum": "你施放原能法术时需要通过@Check[flat|dc:5|name:Nature's Enmity|showDC:all]，否则法术失败。"
+            },
+            "SpellEffectGrease": {
+                "AttendedObject": "被持有物品",
+                "WornObject": "穿戴物品",
+                "Prompt": "选择“被持有物品”或“穿戴物品”。"
+            },
+            "SpellEffectThrallCharge": {
+                "Prompt": {
+                    "DestroyThrall": "是否在这次打击中摧毁奴仆？"
+                }
+            },
+            "Nymph": {
+                "Asterid": {
+                    "Light": "天星仙女宁芙的光照"
+                }
+            },
+            "SpellEffectStoneLance": {
+                "Prompt": "是否重击了站在地上的目标？"
+            },
+            "AdditionalLore": {
+                "Prompt": "选择一个学识子类，或自行输入（例如军事学识）。"
             }
         },
         "RuleElement": {
@@ -9819,16 +9851,16 @@
             },
             "DisruptionAmmunition": {
                 "Greater": {
-                    "Text": "当启动的破法弹药命中目标时，它会尝试反制目标正在维持的一个启动中的法术效果，反制检定调整值为+20（反制环级6）。",
+                    "Text": "当启动的破法弹药命中目标时，它会尝试反制目标正在维持的一个活跃法术效果，反制检定调整值为[[/r 1d20+20 #Counteract]]{+20}（反制环级6）。",
                     "Title": "高等破法弹药"
                 },
                 "Normal": {
-                    "Text": "当启动的破法弹药命中目标时，它会尝试反制目标正在维持的一个启动中的法术效果，反制检定调整值为+11（反制环级3）。",
+                    "Text": "当启动的破法弹药命中目标时，它会尝试反制目标正在维持的一个活跃法术效果，反制检定调整值为[[/r 1d20+11 #Counteract]]{+11}（反制环级3）。",
                     "Title": "破法弹药"
                 },
                 "Major": {
                     "Title": "上等破法弹药",
-                    "Text": "当启动的破法弹药命中目标时，它会尝试反制目标正在维持的一个活跃法术效果，反制检定调整值为+28（反制环级9）。"
+                    "Text": "当启动的破法弹药命中目标时，它会尝试反制目标正在维持的一个活跃法术效果，反制检定调整值为[[/r 1d20+28 #Counteract]]{+28}（反制环级9）。"
                 }
             },
             "EscalationAmmunition": {
@@ -10217,7 +10249,80 @@
             "Vidgame": "电子游戏学识",
             "Weather": "天气学识",
             "Zevgavizeb": "泽乌伽瓦灾布学识",
-            "SalvationsEnd": "救赎终局学识"
+            "SalvationsEnd": "救赎终局学识",
+            "Acupuncture": "针灸学识",
+            "AspisConsortium": "蛇徽财团学识",
+            "Brigh": "布莱学识",
+            "Eoxian": "伊奥克斯人学识",
+            "FirstOnes": "先驱者学识",
+            "Robot": "机器人学识",
+            "Sericulture": "养蚕学识",
+            "StarstoneReactor": "星石反应堆学识",
+            "ThassilonianHistory": "瑟西隆历史学识",
+            "Android": "仿生人学识",
+            "Apostae": "阿泼斯忒学识",
+            "Aspalasch": "阿斯帕拉什学识",
+            "Athamaru": "阿萨鱼人学识",
+            "Atraxid": "纺蛛人学识",
+            "Automaton": "灵导械学识",
+            "AwakenedAnimal": "启蒙动物学识",
+            "Barathu": "飞螅族学识",
+            "Binnaquid": "沼栖族学识",
+            "Borai": "活尸裔学识",
+            "Catfolk": "猫族学识",
+            "Centaur": "半人马学识",
+            "Contemplative": "默思族学识",
+            "Damiar": "达米尔学识",
+            "Delve": "发掘学识",
+            "Dragonkin": "龙人学识",
+            "Dueling": "决斗学识",
+            "Elebrian": "灵脑人学识",
+            "Espionage": "间谍学识",
+            "Faun": "法翁羊人学识",
+            "Gap": "大断层学识",
+            "Gnarefuroid": "拾荒蜗族学识",
+            "Gremlin": "小魔怪学识",
+            "Halfling": "半身人学识",
+            "Hobgoblin": "大地精学识",
+            "Ikeshti": "异客蜥人学识",
+            "Iovo": "伊奥沃学识",
+            "Jotunborn": "巨人裔学识",
+            "Kalo": "卡洛鱼人学识",
+            "Kasatha": "卡萨斯人学识",
+            "Khizar": "奇植族学识",
+            "Kholo": "鬣狗人学识",
+            "LaoShuPo": "老鼠婆学识",
+            "Lashunta": "拉申塔人学识",
+            "Leshy": "莱西学识",
+            "Merfolk": "人鱼学识",
+            "Minotaur": "牛头人学识",
+            "Netherworld": "影界学识",
+            "Newborn": "新诞者学识",
+            "Nuar": "牛尔人学识",
+            "Nymph": "宁芙学识",
+            "Pahtra": "趴爪族学识",
+            "Phasorq": "双相人学识",
+            "Prismeni": "棱光裔学识",
+            "Ratfolk": "鼠族学识",
+            "Samsaran": "轮回者学识",
+            "Sarangay": "水牛人学识",
+            "Sarcesian": "萨瑟蝶人学识",
+            "Shirren": "希伦虫人学识",
+            "Shobhad": "绍贝德人学识",
+            "Skittermander": "轻灵兽学识",
+            "Sprite": "小妖精学识",
+            "Sro": "SRO学识",
+            "Strix": "枭鬼学识",
+            "Surki": "瑟基虫人学识",
+            "Szandite": "桑迪特学识",
+            "Tanuki": "化狸学识",
+            "Tengu": "天狗学识",
+            "Tripkee": "树蛙人学识",
+            "Vlaka": "弗拉卡狼人学识",
+            "Wayang": "剪影人学识",
+            "Yaksha": "夜叉学识",
+            "Yaoguai": "妖怪学识",
+            "Ysoki": "鼠人学识"
         },
         "GenericLabel": {
             "PreviousAction": {
@@ -10542,7 +10647,7 @@
                 },
                 "Directive": {
                     "LeadByExample": {
-                        "DescriptionAlteration": "When you use an act of leadership after issuing one or more envoy directives earlier that turn, you can choose one envoy directive you activated. You grant the lead by example benefits for that directive even if you didn't meet the usual requirements to lead by example. You can do this once per turn.",
+                        "DescriptionAlteration": "如果你在本回合已下达过一项或多项使节指令，那么当你使用领导行动时，可以从中选择一项已启动的指令。即使你未满足以身作则的通常要求，也能赋予该指令的“以身作则”增益。你每回合只能如此做一次。",
                         "Prompt": "是否以身作则？"
                     }
                 },
@@ -10687,13 +10792,30 @@
                         "BoomRipple": {
                             "LabelCommercial": "商用型爆震波纹",
                             "LabelTactical": "战术型爆震波纹",
-                            "CriticalNoteCommercial": "当你以此武器造成重击时，你在打击目标所处空间上由你选定的一个角，制造出一道@Template[type:burst|distance:10]的冲击波；若你是借助主目标职业特性造成重击，则冲击波改用你区域射击的范围。区域内的生物受到@Damage[2d6[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:20|basic|options:area-effect,forced-movement]），豁免大失败的生物会被推离区域中心10尺。这属于强迫移动。",
-                            "CriticalNoteTactical": "当你以此武器造成重击时，你在打击目标所处空间上由你选定的一个角，制造出一道@Template[type:burst|distance:20]的冲击波；若你是借助主目标职业特性造成重击，则冲击波改用你区域射击的范围。区域内的生物受到@Damage[4d6[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:30|basic|options:area-effect,forced-movement]），豁免大失败的生物会被推离区域中心10尺。这属于强迫移动。"
+                            "CriticalNoteCommercial": "当你以此武器造成重击时，你在打击目标所处空间上由你选定的一个角，制造出一道@Template[burst|distance:10]的冲击波；若你是借助主目标职业特性造成重击，则冲击波改用你区域射击的范围。区域内的生物受到@Damage[2d6[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:20|basic|options:area-effect,forced-movement]），豁免大失败的生物会被推离区域中心10尺。这属于强迫移动。",
+                            "CriticalNoteTactical": "当你以此武器造成重击时，你在打击目标所处空间上由你选定的一个角，制造出一道@Template[burst|distance:20]的冲击波；若你是借助主目标职业特性造成重击，则冲击波改用你区域射击的范围。区域内的生物受到@Damage[4d6[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:30|basic|options:area-effect,forced-movement]），豁免大失败的生物会被推离区域中心10尺。这属于强迫移动。"
                         },
                         "RadiationModule": {
                             "LabelCommercial": "商用型辐射模块",
                             "LabelTactical": "战术型辐射模块",
-                            "CriticalNoteCommercial": "重击时，目标必须尝试一次@Check[fortitude|dc:22]对抗重度辐射病。"
+                            "CriticalNoteCommercial": "重击时，目标必须尝试一次@Check[fortitude|dc:22]对抗重度辐射病。",
+                            "CriticalNoteTactical": "重击时，目标必须尝试一次@Check[fortitude|dc:32]对抗超强辐射病。"
+                        },
+                        "GravitationalGenerator": {
+                            "Label": "重力发生器",
+                            "CriticalNote": "<p>当你以所安装武器进行打击、对一个飞行生物造成重击并造成伤害时，目标立即朝最近的表面坠落至多20尺，且其飞行速度降低5尺，持续1分钟。此后对同一生物的成功打击会再次降低其飞行速度。这件强化模块在零重力下无效。</p><p>@UUID[Compendium.sf2e.equipment-effects.Item.nLDcJcNdkmUQATRr]</p>"
+                        },
+                        "ResidualEnergyConductor": {
+                            "ConductAmmunition": "导引弹药"
+                        },
+                        "SuppressionMatrix": {
+                            "LabelCommercial": "商用型压制矩阵",
+                            "LabelTactical": "战术型压制矩阵",
+                            "CriticalNoteCommercial": "当你以此武器造成重击时，目标陷入@UUID[Compendium.sf2e.conditions.Item.enA7BxAjBb7ns1iF]状态，直至你下个回合开始。",
+                            "CriticalNoteTactical": "当你以此武器造成重击时，目标陷入@UUID[Compendium.sf2e.conditions.Item.enA7BxAjBb7ns1iF]状态，直至你下个回合开始。以这种方式被压制期间，目标无法使用反应动作。"
+                        },
+                        "SuspendedFireModulator": {
+                            "NotDelayed": "未延迟"
                         }
                     }
                 },
@@ -10979,7 +11101,7 @@
             },
             "Nuar": {
                 "ThoughtPiercingHorns": {
-                    "Note": "目标还会陷入@UUID[Compendium.sf2e.conditions.Item.Stupefied]{呆滞 Stupefied 2}，直到你的下个回合开始。"
+                    "Note": "重击时，目标还会陷入@UUID[Compendium.sf2e.conditions.Item.e1XGnhKNSQIm5IXg]{呆滞 Stupefied 2}，直到你的下个回合开始。"
                 }
             },
             "Promession": {
@@ -11177,11 +11299,61 @@
                 },
                 "MagneticOrb": {
                     "RollOptionLabel": "磁性球 — 在金属表面上"
+                },
+                "BouncyBall": {
+                    "SecondJump": "第二次跳跃"
+                },
+                "OnARoll": {
+                    "RollOptionLabel": "滚动不停 — 上回合移动过"
                 }
             },
             "Mechanic": {
                 "Exocortex": {
                     "Prompt": "选择你的外皮层。"
+                },
+                "Modify": {
+                    "ModNames": {
+                        "BigBoom": "大爆炸",
+                        "BunkerBuster": "碉堡克星",
+                        "DebilitatingExocortex": "衰弱性外皮层",
+                        "DesperateRepair": "绝境修理",
+                        "EnergyNeutralizer": "能量中和器",
+                        "EnergyVersatility": "能量多变性",
+                        "ExploitiveAssault": "破坏性突袭",
+                        "ExplosiveShot": "爆炸射击",
+                        "GlitchPulse": "故障脉冲",
+                        "HealingMines": "治疗地雷",
+                        "Incapacitant": "制伏",
+                        "Killbot": "杀戮机器",
+                        "LongRangePropulsors": "长距推进器",
+                        "MagneticLevitators": "磁力漂浮器",
+                        "NumbingAnalgesic": "麻木镇痛剂",
+                        "PinpointShot": "精确射击",
+                        "PhysicalVersatility": "物理多变性",
+                        "PowerfulStimulant": "强力兴奋剂",
+                        "ProtectiveExcretions": "保护性分泌物",
+                        "RestorativeBoost": "恢复性强化剂",
+                        "SmartMine": "智能地雷",
+                        "TargetingMine": "锁定地雷",
+                        "TransmutativeCasing": "嬗变弹壳"
+                    },
+                    "ModNotes": {
+                        "BigBoom": "提升物品的半径5尺（如果是爆发），区域5尺（如果是锥形），或则区域10尺（如果是线形）。",
+                        "BunkerBuster": "每当该物品对物体、构造物、载具或具有硬度的生物造成伤害时，目标受到5点额外伤害。或者如果它具有拆毁特征，则同时应用此改装和拆毁的额外伤害。",
+                        "HealingMines": "你的治疗地雷不造成伤害，而是使生物恢复等于地雷伤害骰数量的生命值（@Damage[(floor((@actor.level -1)/2)+2)[healing]]）。与你通常的地雷不同，区域内的生物不尝试豁免检定。",
+                        "NumbingAnalgesic": "除其通常效果外，该物品减少1点@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]状态值。",
+                        "PowerfulStimulant": "除其通常效果外，该物品减少1点@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]或@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]状态值。",
+                        "ProtectiveExcretions": "除其通常效果外，该物品尝试一次@Check[flat|dc:10|showDC:all]，以结束影响目标的一种持续伤害类型。",
+                        "RestorativeBoost": "除其通常效果外，该物品赋予等于物品等级一半（向上取整）的快速治疗，持续3轮。",
+                        "DebilitatingExocortex": "受到你的外皮层伤害的生物必须成功通过一次@Check[fortitude|against:class]豁免对抗你的职业DC，否则会陷入所选的一种或多种状态，直到其下个回合结束。如果你拥有@UUID[Compendium.sf2e.feats.Item.fy5osK1cfSsVaiqx]专长，敌对目标只有在豁免中大成功时才能避免陷入这些状态。",
+                        "HealingMinesInt": "你的治疗地雷不造成伤害，而是使生物恢复生命值，恢复量等于地雷的伤害骰数量加上你的智力调整值（@Damage[((floor((@actor.level -1)/2)+2)+@actor.system.abilities.int.mod)[healing]]）。与你通常的地雷不同，区域内的生物不尝试豁免检定。",
+                        "ImpressiveHealingMines": "你的治疗地雷不造成伤害，而是使生物恢复生命值。地雷每有一个伤害骰，生物就恢复1d6点生命值，再将你的智力调整值加到恢复的生命值总量上（@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[healing]]）。与你通常的地雷不同，区域内的生物不尝试豁免检定。",
+                        "TargetingMine": "增加地雷的伤害，数值等同于你的智力调整值（@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[fire]]或@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[piercing]]）。"
+                    },
+                    "Prompts": {
+                        "Item": "选择要改造的物品。",
+                        "Mod": "选择要应用的改装。"
+                    }
                 }
             },
             "Technomancer": {
