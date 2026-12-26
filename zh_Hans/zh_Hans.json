@@ -147,7 +147,8 @@
                 "Free": "自由行动",
                 "Reaction": "反应",
                 "Single": "单动作"
-            }
+            },
+            "CostActions": "{count} 个动作"
         },
         "ActionActionTypeLabel": "动作类型",
         "ActionActionsLabel": "动作",
@@ -3709,7 +3710,8 @@
             "RemoveFormulaDialogTitle": "删除配方",
             "UnprepareFormulaDialogQuestion": "是否确定要取消{name}准备的配方？",
             "RemoveFormulaDialogQuestion": "是否确定要删除{name}的配方？",
-            "UnprepareFormulaDialogTitle": "取消准备的配方"
+            "UnprepareFormulaDialogTitle": "取消准备的配方",
+            "RestoreFormula": "恢复配方"
         },
         "CraftDCTitle": "DC",
         "CraftItemTitle": "制作",
@@ -3910,7 +3912,8 @@
                     "time": "时间",
                     "peachwood": "桃木",
                     "prediction": "预测",
-                    "aging": "衰老"
+                    "aging": "衰老",
+                    "aucturnite": "奥克腾岩"
                 },
                 "ActorIsImmune": "{actor}对{effect}免疫。",
                 "ActorIsUnaffected": "{actor}不受{effect}影响。"
@@ -5119,6 +5122,10 @@
                 "ClassTraits": {
                     "Name": "职业特征",
                     "Hint": "某一职业的特征"
+                },
+                "SpecificLore": {
+                    "Name": "学识技能",
+                    "Hint": "可通过“额外学识”等专长选择的学识技能（例如龙类学识、战争学识）"
                 }
             },
             "Metagame": {
@@ -7093,7 +7100,8 @@
                 "phase-cutlass": "相位弯刀",
                 "puzzleblade": "拼装刃",
                 "injection-rifle": "注射步枪",
-                "needler-pistol": "针弹手枪"
+                "needler-pistol": "针弹手枪",
+                "molten-edge": "熔融刃"
             }
         },
         "WeaponAbilityLabel": "武器能力",
@@ -9111,7 +9119,7 @@
         "TraitPalinthanos": "溯亡者",
         "TraitWraithvine": "Wraithvine",
         "TraitRatajin": "Ratajin",
-        "TraitLilu": "Lilu",
+        "TraitLilu": "利鲁",
         "TraitSporeborn": "孢植",
         "TraitDescriptionWhetstone": "磨刀石是用于提升武器效能的魔法增幅物品",
         "ActionWithDC": "{label}（DC {dc}）",
@@ -9607,7 +9615,75 @@
         "ModifierDecrease": "降低调整值",
         "ModifierIncrease": "提高调整值",
         "TraitDescriptionFaun": "具有该特征的生物属于法翁羊人族裔。法翁羊人形似山羊，爱好玩乐，追求艺术与奇想。他们通常具有昏暗视觉。具有该特征的能力只能由法翁羊人选取或使用。",
-        "TraitDescriptionShroud": "<p>寿衣饰有与死亡有关的图案，让穿戴者对自己临终时的遭遇有少许决定权。</p><p> 绑定一件寿衣时，你会在心中为死亡做好准备，并指定近亲属。该对象须为一个具有心智的生物，你可以通过姓名，或精确描述其与你的关系来指定，例如父母、最年长的孩子，或配偶的兄弟姐妹。只要你穿着寿衣，你所指定的近亲属就知道你的濒死值，以及你是生是死，即使彼此处于不同位面也一样。每日准备时，你可以更改指定的近亲属。</p>"
+        "TraitDescriptionShroud": "<p>寿衣饰有与死亡有关的图案，让穿戴者对自己临终时的遭遇有少许决定权。</p><p> 绑定一件寿衣时，你会在心中为死亡做好准备，并指定近亲属。该对象须为一个具有心智的生物，你可以通过姓名，或精确描述其与你的关系来指定，例如父母、最年长的孩子，或配偶的兄弟姐妹。只要你穿着寿衣，你所指定的近亲属就知道你的濒死值，以及你是生是死，即使彼此处于不同位面也一样。每日准备时，你可以更改指定的近亲属。</p>",
+        "PreciousMaterialAucturnite": "奥克腾岩",
+        "TraitCoatl": "羽蛇",
+        "TraitDescriptionAstrazoan": " 具有该特征的生物是星蛸族族裔的一份子。具有该特征的能力只能被星蛸族选取或使用。 ",
+        "TraitDescriptionAtraxid": "具有该特征的生物是纺蛛人族裔的一份子。具有该特征的能力只能被纺蛛人选取或使用。",
+        "TraitDescriptionBarathu": "具有该特征的生物是飞螅族族裔的一份子。该种族为漂浮的水母状智慧生命，能够自主改写基因编码。具有该特征的能力只能被飞螅族选取或使用。",
+        "TraitDescriptionBinnaquid": "具有该特征的生物是沼栖族族裔的一份子。具有该特征的能力只能被沼栖族选取或使用。",
+        "TraitDescriptionContemplative": "具有该特征的生物是默思族族裔的一份子。具有该特征的能力只能被默思族选取或使用。",
+        "TraitDescriptionDragonkin": "具有该特征的生物是龙人族裔的一份子。具有该特征的能力只能被龙人选取或使用。",
+        "TraitDescriptionDrift": "具有此特征的生物与漂流域存在关联，通常还具备太空特征。",
+        "TraitDescriptionDrow": "卓尔是精灵的地下近亲，通常拥有黑暗视觉与生俱来的魔法能力。",
+        "TraitDescriptionElebrian": "具有此特征的生物是灵脑人族裔的一份子。具有此特征的能力只能由灵脑人使用或选取。",
+        "TraitDescriptionEnvoy": "这表明了来自使节职业的能力。",
+        "TraitDescriptionGigas": "作为泰坦最早的造物之一，关于他们起源的寥寥传说暗示，吉伽斯诞生于一位在宏大战争中负伤泰坦的鲜血。随后，阿姆内利昂在艾布利多斯地下的洞穴中开辟了属于自己的领地，并满怀戒心地守护着它。",
+        "TraitDescriptionGolem": "魔像是构装体中的一种特殊类型。魔像几乎免疫所有魔法，但大多数魔像都会具备与某些法术相关的弱点。",
+        "TraitDescriptionGuardian": "这表示该能力来自守护者职业。",
+        "TraitDescriptionHardor": "具有该特征的生物是坚叶族族裔的一份子。具有该特征的能力只能被坚叶族选取或使用。",
+        "TraitDescriptionHarrowCourt": "该特性与天命套牌及哈罗庭院相关，且仅限于《盗运魔牌》冒险之路使用。",
+        "TraitDescriptionHungerseed": "拥有恶鬼血统的人。",
+        "TraitDescriptionIkeshti": "具有此特征的生物是异客蜥人族裔的一份子。具有此特征的能力只能由异客蜥人使用或选取。",
+        "TraitDescriptionJinsul": "来自荡劫星域（Scoured Stars）的等级制外星生物。",
+        "TraitDescriptionKalo": "具有该特征的生物是卡洛鱼人族裔的一份子。具有该特征的能力只能被卡洛鱼人选取或使用。",
+        "TraitDescriptionKhizar": "具有此特征的生物是奇植族族裔的一份子。具有此特征的能力只能由奇植族使用或选取。",
+        "TraitDescriptionKucharn": "一种来自浩界的贪食性虫类物种，亦被称为“虫群”。",
+        "TraitDescriptionMecenaic": "具有该特征的生物是四臂蜗族族裔的一份子。具有该特征的能力只能被四臂蜗族选取或使用。",
+        "TraitDescriptionMystic": "这表明了来自秘术师职业的能力。",
+        "TraitDescriptionOperative": "这表明了来自特工职业的能力。",
+        "TraitDescriptionOrd": "具有该特征的生物是奥德族裔的一份子。具有该特征的能力只能被奥德选取或使用。",
+        "TraitDescriptionPhasorq": "具有该特征的生物是双相人族裔的一份子。具有该特征的能力只能被双相人选取或使用。",
+        "TraitDescriptionSarangay": "生活在民那塔群岛上的强大水牛头战士，以额头上的魔法宝石而闻名，这些宝石据说蕴含着他们的灵魂。",
+        "TraitDescriptionSarcesian": "具有该特征的生物是萨瑟蝶人族裔的一份子。具有该特征的能力只能被萨瑟蝶人选取或使用。",
+        "TraitDescriptionShobhad": "具有此特征的生物是绍贝德人族裔的一份子。具有此特征的能力只能由绍贝德人使用或选取。",
+        "TraitDescriptionSkittermander": "具有该特征的生物是轻灵兽族裔的一份子。轻灵兽天性热忱助人。具有该特征的能力只能被轻灵兽选取或使用。",
+        "TraitDescriptionSolarian": "这表明了来自恒星武士职业的能力。",
+        "TraitDescriptionSoldier": "这表明了来自士兵职业的能力。",
+        "TraitDescriptionSpectra": "三贤一的仆从，常见于漂流域。",
+        "TraitDescriptionTanuki": "这个词既指原产于明海的一种浣熊状动物，也指拥有变形能力的智慧狸猫。",
+        "TraitDescriptionTraversal": "这些能力可轻松适配其他移动形式。带有此特征的动作包含一个或多个行走动作，但也能便捷地调整为其他移动方式。若你具备对应的移动类型，可用掘地、攀爬、飞行或游泳动作替换任意行走动作。（对行走的任何调整——如速度加值或减值——同样适用于替换后的移动类型。）",
+        "TraitDescriptionVesk": "具有该特征的生物是维斯克蜥人族裔的一份子。维斯克蜥人是骄傲的征服者，始终渴望证明自身力量。具有该特征的能力只能被维斯克蜥人选取或使用。",
+        "TraitDescriptionVlaka": "具有该特征的生物是弗拉卡狼人族裔的一份子。具有该特征的能力只能被弗拉卡狼人选取或使用。",
+        "TraitDescriptionWitchwarper": "这表明了来自织维巫师职业的能力。",
+        "TraitDescriptionYaksha": "从第一世界移民到格拉利昂的神圣精魂。",
+        "TraitDescriptionYaoguai": "通常以简单的动物、物体或植物的身份开始，但通过修炼的力量找到了超越其原始形态的方法的存在。",
+        "TraitElindrian": "艾琳卓人",
+        "TraitDescriptionKasatha": "具有此特征的生物是卡萨斯人族裔的一份子。卡萨斯人是来自濒亡世界的四臂移民，尊崇宇宙平衡与传统。具有此特征的能力只能由卡萨斯人使用或选取。",
+        "TraitDescriptionLashunta": "具有此特征的生物是拉申塔人族裔的一份子。拉申塔人是以独特双态性著称的迷人通灵者。具有此特征的能力只能由拉申塔人使用或选取。",
+        "TraitDescriptionPahtra": "具有此特征的生物是趴爪族族裔的一份子。趴爪族为猫形智慧种族，崇尚竞争、音乐与自由。具有此特征的能力只能由趴爪族使用或选取。",
+        "PreciousMaterialAucturniteDescription": "奥克腾岩是行星奥克腾残留的黯黄矿物。这种矿石常呈新月形。基本的奥克腾岩飞轮实际上是用未经精炼的奥克腾岩制成的，这种原矿不适合打造其他武器。奥克腾岩武器获得重击（心灵）特征。高品质奥克腾岩武器和标准品质奥克腾岩飞轮除了获得所属武器组通常的重击专精效果外，还会获得心灵重击专精效果。你可以半价制作、购买或改良永久安装在高品质奥克腾岩飞轮上的恐惧投射器强化模块。该模块不占用强化模块槽。",
+        "TraitDescriptionTrial": "具有考验特征的仪式并不止于初次施行时所需的检定。通常，你还需在此后满足一个或多个条件，才能获得仪式的全部好处。具体条件见各仪式的说明，例如击败指定数量的某类怪物，或完成其他壮举、取得其他显著成就。",
+        "TraitDescriptionElindrian": "这些来自工业化卫星的生物形似被污染腐蚀的弗米蚁族，彼此通过心灵感应联结，能够实现近乎即时的沟通，并与一只被称为“乌库兰的恐噩”的巨大放射性泥怪有着原始层面的联系。",
+        "TraitDescriptionJotunborn": "具有此特征的生物是巨人裔族裔的一份子。巨人裔身材高大，由泰坦这一古老巨人族群的鲜血塑造而成，通常拥有昏暗视觉。具有此特征的能力只能由巨人裔使用或选取。具有此特征的武器由巨人裔制造和使用。",
+        "TraitDescriptionShirren": "具有该特征的生物是希伦虫人族裔的一份子。希伦虫人形似昆虫，具有心灵感应能力。他们摆脱了虫群的蜂巢思维，正在寻找生命的意义。具有该特征的能力只能被希伦虫人选取或使用。",
+        "TraitDescriptionMinibot": "具有迷你机器人特征的物品是跟随并协助玩家角色的超小型机器人。",
+        "TraitDescriptionGravity": "质量巨大的物体会形成重力中心。其他物体会朝该中心坠落，所受力的大小与前者的体积有关。这种重力也称为“正常重力”。",
+        "TraitBattlement1d4AcidTwin": "附械1d4 酸蚀（成对）",
+        "TraitBattlement1d4PInjection": "附械1d4 P（注射）",
+        "TraitBattlement1d8PUnwieldy": "附械1d8 P（粗笨）",
+        "TraitBlockingFire": "格挡（火焰）",
+        "TraitBlockingPoison": "格挡（毒素）",
+        "TraitBlockingSonic": "格挡（音波）",
+        "TraitDeflectingMeleeTech": "偏转近战科技攻击",
+        "TraitDeflectingRangedFire": "偏转远程火焰攻击",
+        "TraitDeflectingSonic": "偏转音波",
+        "TraitFortifyingDisease": "加固（疾病）",
+        "TraitFortifyingMental": "加固（心灵）",
+        "TraitFortifyingRadiation": "加固（辐射）",
+        "TraitInstalledTwoHandedMeleeWeapon": "内嵌（双手近战武器）",
+        "TraitInstalledTwoHandedWeapon": "内嵌（双手武器）",
+        "TraitDescriptionLilu": "所有利鲁都是混乱邪恶的魔族，能飞，免疫疾病，兼具鸟类与人形的特征，拥有黑暗视觉和生命感知，对物理伤害有抗力（寒铁除外）。它们大多拥有若干原能内在法术，往往包括原能版的次元门。"
     },
     "DOCUMENT": {
         "Combat": "遭遇",
