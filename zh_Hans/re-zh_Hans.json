@@ -11348,7 +11348,9 @@
                         "DebilitatingExocortex": "受到你的外皮层伤害的生物必须成功通过一次@Check[fortitude|against:class]豁免对抗你的职业DC，否则会陷入所选的一种或多种状态，直到其下个回合结束。如果你拥有@UUID[Compendium.sf2e.feats.Item.fy5osK1cfSsVaiqx]专长，敌对目标只有在豁免中大成功时才能避免陷入这些状态。",
                         "HealingMinesInt": "你的治疗地雷不造成伤害，而是使生物恢复生命值，恢复量等于地雷的伤害骰数量加上你的智力调整值（@Damage[((floor((@actor.level -1)/2)+2)+@actor.system.abilities.int.mod)[healing]]）。与你通常的地雷不同，区域内的生物不尝试豁免检定。",
                         "ImpressiveHealingMines": "你的治疗地雷不造成伤害，而是使生物恢复生命值。地雷每有一个伤害骰，生物就恢复1d6点生命值，再将你的智力调整值加到恢复的生命值总量上（@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[healing]]）。与你通常的地雷不同，区域内的生物不尝试豁免检定。",
-                        "TargetingMine": "增加地雷的伤害，数值等同于你的智力调整值（@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[fire]]或@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[piercing]]）。"
+                        "TargetingMine": "增加地雷的伤害，数值等同于你的智力调整值（@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[fire]]或@Damage[(((floor((@actor.level -1)/2)+2)d6)+@actor.system.abilities.int.mod)[piercing]]）。",
+                        "ExploitiveAssault": "该物品造成的任何伤害（包括溅射和持续伤害）忽略等于你等级的该种抗力。",
+                        "GlitchPulse": "<p>目标必须尝试一次@Check[fortitude|against:class|options:inflicts:glitching]豁免，对抗你的职业DC，结果如下。</p>\n<p><strong>大成功</strong> 该生物免疫故障脉冲改装24小时。</p>\n<p><strong>成功</strong> 该生物及其装备不受影响。</p>\n<p><strong>失败</strong> 如果该生物具有科技特征，则陷入@UUID[Compendium.sf2e.conditions.Item.6A2QDy8wRGCVQsSd]3，持续1轮。否则，从该生物拥有的具有科技特征的物品中随机选取一件，使其陷入故障3，持续1轮。优先从该生物持用或持握的物品中选取。</p>\n<p><strong>大失败</strong> 同失败，但故障3持续1分钟。</p>"
                     },
                     "Prompts": {
                         "Item": "选择要改造的物品。",
