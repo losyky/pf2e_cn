@@ -1207,6 +1207,16 @@
                 "Notes": {
                     "success": "<strong>成功</strong> 你成为载具的驾驶员，或是在载具处于失控状态时，取回其控制。"
                 }
+            },
+            "BattleMedicine": {
+                "Label": "战地医疗",
+                "Description": "<p><strong>需求</strong> 你持握或穿戴着@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]。</p><hr /><p>即使在激战中你也能包扎好伤口。尝试一次[[/act battle-medicine]]{医疗}检定，DC与@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]相同，并且恢复相应数额的生命值。这么做不会移除受伤状态。和治疗伤势一样，如果你的熟练度达到最低要求，也可以用更高的DC尝试检定。目标随后将在1天内@UUID[Compendium.pf2e.feat-effects.Item.2XEYQNZTCGpdkyR6]{免疫}你的战地医疗。这不会让目标免疫治疗伤势，也不会在其它情况下视为治疗伤势。</p>",
+                "Immunity": "目标随后将在1天内@UUID[Compendium.pf2e.feat-effects.Item.2XEYQNZTCGpdkyR6]{免疫}你的战地医疗。",
+                "Rolls": {
+                    "BattleMedicine": "治疗骰：战地医疗",
+                    "BattleMedicineCriticalFailure": "伤害骰：战地医疗"
+                },
+                "SkillSelect": "战地医疗技能"
             }
         },
         "ActionsCheck": {
